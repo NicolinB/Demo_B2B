@@ -1,1 +1,1 @@
-# Demo_B2B
+Demo Automatizare B2B Project.
